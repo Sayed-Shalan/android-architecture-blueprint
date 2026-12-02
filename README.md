@@ -1,5 +1,7 @@
 # android-architecture-blueprint
 
+[![CI](https://github.com/Sayed-Shalan/android-architecture-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/Sayed-Shalan/android-architecture-blueprint/actions/workflows/ci.yml)
+
 A small Kotlin booking list that shows a module split, a repository boundary, and a lifecycle-aware Compose screen. The data shown at runtime is in memory. Networking is intentionally not in this repository.
 
 ## What is implemented
@@ -51,7 +53,7 @@ Decisions are in [docs/adr](docs/adr).
 - No network, persistence, or authentication.
 - One screen. There is no navigation graph.
 - Copy in the Compose screen is English only.
-- CI is defined in `.github/workflows/ci.yml`.
+- CI runs tests, lint and `assembleDebug` on every push and pull request (`.github/workflows/ci.yml`).
 
 ## License
 
