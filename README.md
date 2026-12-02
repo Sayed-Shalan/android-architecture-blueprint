@@ -13,7 +13,7 @@ A small Kotlin booking list that shows a module split, a repository boundary, an
 
 ## Versions
 
-Checked against Maven metadata and the Android Gradle Plugin 9.4 release notes on 23 October 2026. The machine this was built on has JDK 17, Android SDK platforms 37.0 and 37.2, and build-tools 36.0.0.
+Versions as of October 2026, taken from Maven metadata and the Android Gradle Plugin 9.4 release notes. Built with JDK 17, Android SDK platforms 37.0 and 37.2, and build-tools 36.0.0.
 
 - Android Gradle Plugin 9.4.1, which brings its own Kotlin support. The `org.jetbrains.kotlin.android` plugin is not applied.
 - Gradle 9.6.0
@@ -22,7 +22,7 @@ Checked against Maven metadata and the Android Gradle Plugin 9.4 release notes o
 - Compose BOM 2026.09.00
 - Activity Compose 1.13.0
 - Lifecycle 2.11.0
-- `compileSdk` 37, `targetSdk` 36, `minSdk` 26. Compose BOM 2026.09.00 requires API 37 at compile time. SDK platforms 37.0 and 37.2 were installed locally for that check. The app still targets 36.
+- `compileSdk` 37, `targetSdk` 36, `minSdk` 26. Compose BOM 2026.09.00 requires API 37 at compile time. The app still targets 36.
 
 ## Architecture
 
@@ -51,7 +51,7 @@ Decisions are in [docs/adr](docs/adr).
 - No network, persistence, or authentication.
 - One screen. There is no navigation graph.
 - Copy in the Compose screen is English only.
-- CI is in `.github/workflows/ci.yml`. This README has no status badge until that workflow has passed on GitHub.
+- CI is defined in `.github/workflows/ci.yml`.
 
 ## License
 
