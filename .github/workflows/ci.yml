@@ -17,8 +17,10 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - uses: android-actions/setup-android@v3
-      - name: Install compile SDK 37
-        run: sdkmanager "platforms;android-37.0"
+      - name: Accept SDK licenses and install compile SDK 37
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          "$SDKMANAGER" "platforms;android-37.0"
       - uses: gradle/actions/setup-gradle@v4
       - run: ./gradlew test lintDebug assembleDebug --stacktrace
